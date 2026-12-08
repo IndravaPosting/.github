@@ -1,0 +1,25 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, what you got. Never paste an API key.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: A minimal snippet or command.
+  - type: input
+    id: version
+    attributes:
+      label: Package version and runtime
+      placeholder: "0.1.0, Node 22"
+  - type: input
+    id: request
+    attributes:
+      label: Request id or response status (optional)

@@ -1,0 +1,16 @@
+name: Post to Indrava
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: IndravaPosting/indrava-action@v0
+        with:
+          api-key: ${{ secrets.INDRAVA_API_KEY }}
+          channels: "<channel id>"
+          text: "${{ github.event.release.name }} is out: ${{ github.event.release.html_url }}"
+          action: draft # draft saves a draft; schedule or publish need the posts:publish scope

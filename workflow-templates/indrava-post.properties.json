@@ -1,0 +1,6 @@
+{
+  "name": "Post to Indrava",
+  "description": "Save, schedule or publish a social media post when something happens in your repository.",
+  "iconName": "octicon megaphone",
+  "categories": ["Automation"]
+}

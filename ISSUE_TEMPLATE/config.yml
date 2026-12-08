@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://indrava.forumulate.com
+    about: Guides, API reference and help articles.
+  - name: Security issue
+    url: https://github.com/IndravaPosting/.github/blob/main/SECURITY.md
+    about: Report vulnerabilities privately to security@indrava.net.
