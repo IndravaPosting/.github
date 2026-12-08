@@ -13,4 +13,5 @@ jobs:
           api-key: ${{ secrets.INDRAVA_API_KEY }}
           channels: "<channel id>"
           text: "${{ github.event.release.name }} is out: ${{ github.event.release.html_url }}"
-          action: draft # draft saves a draft; schedule or publish need the posts:publish scope
+          # leave schedule empty to save a draft; "now" or an ISO time needs the posts:publish scope
+          # schedule: "now"
